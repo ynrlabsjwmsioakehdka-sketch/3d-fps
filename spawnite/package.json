@@ -24,6 +24,35 @@
     "devices": [
       "desktop"
     ],
-    "game": "68788789"
+    "game": "68788789",
+    "store": {
+      "name": "Ironline — Tactical FPS",
+      "genre": "shooter",
+      "tags": [
+        "action",
+        "war"
+      ],
+      "age": "16+",
+      "tagline": "Lead an AI squad into close-quarters firefights across six maps.",
+      "description": "Take the high catwalk or push through the loading bay to capture the yard. Fight alongside AI teammates in Team Deathmatch, Control and Rotating Control. Set the team size and bot difficulty before each round.\n\nPractice at the 5–50 m range or explore all six maps without enemies or a timer. This solo edition uses a mouse and keyboard and requires a desktop browser with WebGL2 and hardware acceleration. Contains realistic gunfire and blood effects.\n\nOriginal game by Kwuang Tang (cktang88). Adapted for Spawnite from github.com/cktang88/3d-fps.",
+      "capture": {
+        "file": "store/warehouse.jpg",
+        "alt": "First-person view of the crane hall at Depot, with a scoped rifle and crates on either side."
+      },
+      "previews": [
+        {
+          "file": "store/sun.jpg",
+          "alt": "A player watches the sunlit yard and silos from the bridge."
+        },
+        {
+          "file": "store/catwalk.jpg",
+          "alt": "A metal catwalk overlooks the warehouse floor."
+        },
+        {
+          "file": "store/containers.jpg",
+          "alt": "Stacked shipping containers provide cover in the industrial yard."
+        }
+      ]
+    }
   }
 }
